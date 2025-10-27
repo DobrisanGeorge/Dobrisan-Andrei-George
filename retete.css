@@ -1,0 +1,94 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f6f1;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #c0392b;
+}
+
+p {
+    text-align: center;
+    color: #333;
+    width: 80%;
+    margin: 0 auto 30px auto;
+    font-size: 1.1em;
+}
+
+.retete {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.reteta {
+    background-color: #fff;
+    border-radius: 10px;
+    width: 300px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+    padding: 15px;
+}
+
+.reteta img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.reteta h3 {
+    margin: 10px 0;
+    color: #b03a2e;
+}
+
+.reteta p {
+    font-size: 0.95em;
+    color: #555;
+}
+
+.reteta a {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    color: #c0392b;
+    font-weight: bold;
+}
+
+.reteta a:hover {
+    text-decoration: underline;
+}
+
+.abonare form {
+    background-color: white;
+    width: 350px;
+    margin: 40px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+form input {
+    width: 90%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+form button {
+    background-color: #c0392b;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background-color: #a93226;
+}
