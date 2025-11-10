@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exercitiul 5 - JavaScript</title>
+</head>
+<body>
+
+    <script>
+        var l1 = 5;
+        var l2 = 5;
+        var l3 = 8;
+
+        var esteTriunghi = (l1 + l2 > l3) && (l1 + l3 > l2) && (l2 + l3 > l1);
+        var estePozitiv = (l1 > 0) && (l2 > 0) && (l3 > 0);
+
+        if (esteTriunghi && estePozitiv) {
+            console.log("Cele 3 laturi pot forma un triunghi.");
+
+            if (l1 === l2 && l2 === l3) {
+                console.log("Tipul triunghiului este: Echilateral.");
+            }
+            else if (l1 === l2 || l1 === l3 || l2 === l3) {
+                console.log("Tipul triunghiului este: Isoscel.");
+            }
+            else {
+                console.log("Tipul triunghiului este: Oarecare.");
+            }
+        } else {
+            console.log("Cele 3 laturi NU pot forma un triunghi.");
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exercitiul 3 - JavaScript</title>
+</head>
+<body>
+
+    <script>
+        var numar1 = 15;
+        var numar2 = 4;
+        var numar3 = 12;
+
+        if (numar1 >= numar2 && numar1 >= numar3) {
+            if (numar2 >= numar3) {
+                console.log(numar1 + ", " + numar2 + ", " + numar3);
+            } else {
+                console.log(numar1 + ", " + numar3 + ", " + numar2);
+            }
+        } else if (numar2 >= numar1 && numar2 >= numar3) {
+            if (numar1 >= numar3) {
+                console.log(numar2 + ", " + numar1 + ", " + numar3);
+            } else {
+                console.log(numar2 + ", " + numar3 + ", " + numar1);
+            }
+        } else {
+            if (numar1 >= numar2) {
+                console.log(numar3 + ", " + numar1 + ", " + numar2);
+            } else {
+                console.log(numar3 + ", " + numar2 + ", " + numar1);
+            }
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exercitiul 4 - JavaScript</title>
+</head>
+<body>
+
+    <script>
+        var laturaA = 20;
+        var laturaB = 15;
+        var laturaC = 20;
+        var laturaD = 15;
+
+        var laturiDreptunghi = (laturaA == laturaC) && (laturaB == laturaD) && (laturaA > 0 && laturaB > 0);
+
+        if (laturiDreptunghi) {
+            var lungime = laturaA;
+            var latime = laturaB;
+
+            var perimetru = 2 * (lungime + latime);
+            var arie = lungime * latime;
+
+            console.log("Cele 4 numere pot reprezenta laturi ale unui dreptunghi!");
+            console.log("Perimetrul este: " + perimetru + ". Aria este: " + arie + ".");
+        } else {
+            console.log("Cele 4 numere nu pot reprezenta laturi ale unui dreptunghi!");
+        }
+    </script>
+
+</body>
+</html>
